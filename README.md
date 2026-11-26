@@ -7,7 +7,7 @@ Student & Developer | Building the Web, One Line at a Time
 Hello! My name is Saranphat Sridadech, and I am a student at Nakhonsawan School. I have a deep passion for coding and web development, and I love learning new technologies to expand my skill set. My primary expertise lies in Python, HTML, and CSS, but I'm always open to exploring new programming languages and frameworks to broaden my knowledge.
 
 *   🌍  I'm based in Nakhon Sawan, Thailand
-*   🖥️  See my portfolio at [saranphat.netlify.app](http://saranphat.netlify.app/)
+*   🖥️  See my portfolio at [nu3adev.site](nu3adev.site)
 *   🧠  I'm learning ".PY"
 *   🤝  I'm open to collaborating on Python Projects, Web Development Projects
 ### Skills 
